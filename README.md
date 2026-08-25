@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Davit Ugulava</h1>
+<h1 align="center">Hi, I'm Davit Ugulava</h1>
 <h3 align="center">Ethical Hacker & Full-Stack Developer from Georgia</h3>
 <h4 align="center">:computer: Security-focused software engineer with a passion for ethical hacking and building secure applications. 
 I started coding in 2020, took a break, and came back stronger in 2021 — never stopped since. 
