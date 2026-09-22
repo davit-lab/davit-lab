@@ -2,12 +2,13 @@
 
 # Hi there, I'm Davit Ugulava 👋
 
-### Ethical Hacker & Full-Stack Developer from Georgia 🇬🇪
+### Ethical Hacker & Full-Stack Developer from Tbilisi, Georgia 🇬🇪
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Securing+systems%2C+not+breaking+them;Full-Stack+Developer+%7C+React+%2F+Python+%2F+PHP;Preparing+for+Law+School+%E2%9A%96%EF%B8%8F;Privacy+%26+Tor+Network+Enthusiast" alt="Typing SVG" />
 
 <img src="https://komarev.com/ghpvc/?username=davit-lab&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
 <img src="https://img.shields.io/github/followers/davit-lab?label=Followers&style=flat&color=0e75b6" alt="followers" />
+<img src="https://img.shields.io/badge/🚧_status-working_on_a_big_project-orange?style=flat" alt="status" />
 
 </div>
 
@@ -21,7 +22,8 @@
 - 🧅 **Privacy Advocate** — Tor network & anonymity enthusiast
 - ⚖️ **Future Law Student** — bridging technology and justice
 - 🌱 Coding since 2020 — took a break, came back stronger in 2021, and never stopped
-- 🌍 **Languages:** Georgian, English
+- 📍 Based in **Tbilisi, Georgia** — 🌍 Speak **Georgian & English**
+- 🌐 Portfolio: [codezero.ge](https://codezero.ge)
 - 📂 All my projects: [github.com/davit-lab](https://github.com/davit-lab)
 
 > I think of hacking skills like a locksmith's — best used to protect doors, not break them down.
@@ -48,6 +50,21 @@
 
 ---
 
+### 📌 Featured Repositories
+
+<div align="center">
+
+<a href="https://github.com/davit-lab/sneakers"><img src="https://github-readme-stats.vercel.app/api/pin/?username=davit-lab&repo=sneakers&theme=radical&border_color=7F3FBF&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF" alt="sneakers repo" height="150"/></a>
+<a href="https://github.com/davit-lab/fddfd"><img src="https://github-readme-stats.vercel.app/api/pin/?username=davit-lab&repo=fddfd&theme=radical&border_color=7F3FBF&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF" alt="CS50 Python solutions" height="150"/></a>
+<a href="https://github.com/davit-lab/educational.py"><img src="https://github-readme-stats.vercel.app/api/pin/?username=davit-lab&repo=educational.py&theme=radical&border_color=7F3FBF&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF" alt="educational.py repo" height="150"/></a>
+<a href="https://github.com/davit-lab/indexation"><img src="https://github-readme-stats.vercel.app/api/pin/?username=davit-lab&repo=indexation&theme=radical&border_color=7F3FBF&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF" alt="indexation repo" height="150"/></a>
+
+</div>
+
+> 💡 Swap these out any time — `github-readme-stats` pins auto-update with each repo's live star/fork count.
+
+---
+
 ### 📊 GitHub Stats
 
 <div align="center">
@@ -68,16 +85,12 @@
 <div align="center">
 
 <a href="mailto:datosandro951@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email"/></a>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"/></a>
-<a href="https://instagram.com/YOUR_INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram"/></a>
-<a href="https://twitter.com/YOUR_TWITTER"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="twitter"/></a>
+<a href="https://www.linkedin.com/in/david-ugulava-a33b0232a/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"/></a>
+<a href="https://www.instagram.com/davit41000/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram"/></a>
+<a href="https://www.facebook.com/davit.ugulava.24496"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="facebook"/></a>
+<a href="https://codezero.ge"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="portfolio"/></a>
 
 </div>
-
-<!--
-  Replace YOUR_LINKEDIN / YOUR_INSTAGRAM / YOUR_TWITTER above with your actual handles,
-  or delete the badges you don't use.
--->
 
 <div align="center">
 
