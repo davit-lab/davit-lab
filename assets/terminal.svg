@@ -1,0 +1,35 @@
+<svg width="800" height="350" viewBox="0 0 800 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Terminal: whoami and about.txt">
+<defs>
+<clipPath id="r"><rect width="800" height="350" rx="12"/></clipPath>
+<clipPath id="c0"><rect x="36" y="67" width="0" height="24"><animate attributeName="width" values="0.0;9.1;18.2;27.3;36.4;45.5;54.6;63.7;900" keyTimes="0.0000;0.1111;0.2222;0.3333;0.4444;0.5556;0.6667;0.7778;0.8889" calcMode="discrete" begin="0.80s" dur="0.63s" fill="freeze"/></rect></clipPath>
+<clipPath id="c1"><rect x="36" y="95" width="0" height="24"><animate attributeName="width" values="0.0;9.1;18.2;27.3;36.4;45.5;54.6;63.7;72.8;81.9;91.0;100.1;109.2;900" keyTimes="0.0000;0.0714;0.1429;0.2143;0.2857;0.3571;0.4286;0.5000;0.5714;0.6429;0.7143;0.7857;0.8571;0.9286" calcMode="discrete" begin="1.78s" dur="0.42s" fill="freeze"/></rect></clipPath>
+<clipPath id="c2"><rect x="36" y="123" width="0" height="24"><animate attributeName="width" values="0.0;9.1;18.2;27.3;36.4;45.5;54.6;63.7;72.8;81.9;91.0;100.1;109.2;118.3;127.4;900" keyTimes="0.0000;0.0625;0.1250;0.1875;0.2500;0.3125;0.3750;0.4375;0.5000;0.5625;0.6250;0.6875;0.7500;0.8125;0.8750;0.9375" calcMode="discrete" begin="2.32s" dur="1.12s" fill="freeze"/></rect></clipPath>
+<clipPath id="c3"><rect x="36" y="151" width="0" height="24"><animate attributeName="width" values="0.0;9.1;18.2;27.3;36.4;45.5;54.6;63.7;72.8;81.9;91.0;100.1;109.2;118.3;127.4;136.5;145.6;154.7;163.8;172.9;182.0;191.1;200.2;209.3;218.4;227.5;236.6;245.7;254.8;263.9;273.0;282.1;291.2;300.3;309.4;318.5;327.6;336.7;345.8;354.9;364.0;373.1;382.2;391.3;400.4;409.5;418.6;427.7;436.8;445.9;455.0;900" keyTimes="0.0000;0.0192;0.0385;0.0577;0.0769;0.0962;0.1154;0.1346;0.1538;0.1731;0.1923;0.2115;0.2308;0.2500;0.2692;0.2885;0.3077;0.3269;0.3462;0.3654;0.3846;0.4038;0.4231;0.4423;0.4615;0.4808;0.5000;0.5192;0.5385;0.5577;0.5769;0.5962;0.6154;0.6346;0.6538;0.6731;0.6923;0.7115;0.7308;0.7500;0.7692;0.7885;0.8077;0.8269;0.8462;0.8654;0.8846;0.9038;0.9231;0.9423;0.9615;0.9808" calcMode="discrete" begin="3.79s" dur="1.04s" fill="freeze"/></rect></clipPath>
+<clipPath id="c4"><rect x="36" y="179" width="0" height="24"><animate attributeName="width" values="0.0;9.1;18.2;27.3;36.4;45.5;54.6;63.7;72.8;81.9;91.0;100.1;109.2;118.3;127.4;136.5;145.6;154.7;163.8;172.9;182.0;191.1;200.2;209.3;218.4;227.5;236.6;245.7;254.8;900" keyTimes="0.0000;0.0333;0.0667;0.1000;0.1333;0.1667;0.2000;0.2333;0.2667;0.3000;0.3333;0.3667;0.4000;0.4333;0.4667;0.5000;0.5333;0.5667;0.6000;0.6333;0.6667;0.7000;0.7333;0.7667;0.8000;0.8333;0.8667;0.9000;0.9333;0.9667" calcMode="discrete" begin="4.95s" dur="0.60s" fill="freeze"/></rect></clipPath>
+<clipPath id="c5"><rect x="36" y="207" width="0" height="24"><animate attributeName="width" values="0.0;9.1;18.2;27.3;36.4;45.5;54.6;63.7;72.8;81.9;91.0;100.1;109.2;118.3;127.4;136.5;145.6;154.7;163.8;172.9;182.0;191.1;200.2;209.3;218.4;227.5;236.6;245.7;254.8;263.9;900" keyTimes="0.0000;0.0323;0.0645;0.0968;0.1290;0.1613;0.1935;0.2258;0.2581;0.2903;0.3226;0.3548;0.3871;0.4194;0.4516;0.4839;0.5161;0.5484;0.5806;0.6129;0.6452;0.6774;0.7097;0.7419;0.7742;0.8065;0.8387;0.8710;0.9032;0.9355;0.9677" calcMode="discrete" begin="5.67s" dur="0.62s" fill="freeze"/></rect></clipPath>
+<clipPath id="c6"><rect x="36" y="235" width="0" height="24"><animate attributeName="width" values="0.0;9.1;18.2;27.3;36.4;45.5;54.6;63.7;72.8;81.9;91.0;100.1;109.2;118.3;127.4;136.5;145.6;154.7;163.8;172.9;182.0;191.1;200.2;900" keyTimes="0.0000;0.0417;0.0833;0.1250;0.1667;0.2083;0.2500;0.2917;0.3333;0.3750;0.4167;0.4583;0.5000;0.5417;0.5833;0.6250;0.6667;0.7083;0.7500;0.7917;0.8333;0.8750;0.9167;0.9583" calcMode="discrete" begin="6.41s" dur="0.48s" fill="freeze"/></rect></clipPath>
+<clipPath id="c7"><rect x="36" y="263" width="0" height="24"><animate attributeName="width" values="0.0;9.1;18.2;27.3;36.4;45.5;54.6;63.7;72.8;81.9;91.0;100.1;109.2;118.3;127.4;136.5;145.6;154.7;163.8;172.9;182.0;191.1;200.2;209.3;218.4;227.5;236.6;245.7;254.8;263.9;273.0;282.1;291.2;300.3;309.4;318.5;327.6;336.7;345.8;354.9;364.0;373.1;382.2;391.3;400.4;409.5;418.6;427.7;436.8;900" keyTimes="0.0000;0.0200;0.0400;0.0600;0.0800;0.1000;0.1200;0.1400;0.1600;0.1800;0.2000;0.2200;0.2400;0.2600;0.2800;0.3000;0.3200;0.3400;0.3600;0.3800;0.4000;0.4200;0.4400;0.4600;0.4800;0.5000;0.5200;0.5400;0.5600;0.5800;0.6000;0.6200;0.6400;0.6600;0.6800;0.7000;0.7200;0.7400;0.7600;0.7800;0.8000;0.8200;0.8400;0.8600;0.8800;0.9000;0.9200;0.9400;0.9600;0.9800" calcMode="discrete" begin="7.01s" dur="1.00s" fill="freeze"/></rect></clipPath>
+<clipPath id="c8"><rect x="36" y="291" width="0" height="24"><animate attributeName="width" values="0.0;9.1;900" keyTimes="0.0000;0.3333;0.6667" calcMode="discrete" begin="8.13s" dur="0.21s" fill="freeze"/></rect></clipPath>
+
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#1b2030"/></linearGradient>
+<style>text{font-family:'Fira Code','Cascadia Code',Consolas,'Courier New',monospace;font-size:15px}.cur{opacity:0;animation:bl 1s steps(1) infinite;animation-delay:8.46s}@keyframes bl{0%{opacity:1}50%{opacity:0}}</style>
+</defs>
+<g clip-path="url(#r)">
+<rect width="800" height="350" fill="#0d1117"/>
+<rect width="800" height="38" fill="url(#bar)"/>
+<circle cx="24" cy="19" r="6" fill="#ff5f56"/><circle cx="46" cy="19" r="6" fill="#ffbd2e"/><circle cx="68" cy="19" r="6" fill="#27c93f"/>
+<text x="400" y="24" text-anchor="middle" fill="#8b949e" style="font-size:13px">davit@codezero: ~</text>
+<text x="40" y="84" clip-path="url(#c0)"><tspan fill="#27c93f">$ </tspan><tspan fill="#e6edf3">whoami</tspan></text>
+<text x="40" y="112" clip-path="url(#c1)"><tspan fill="#00d4ff">davit-ugulava</tspan></text>
+<text x="40" y="140" clip-path="url(#c2)"><tspan fill="#27c93f">$ </tspan><tspan fill="#e6edf3">cat about.txt</tspan></text>
+<text x="40" y="168" clip-path="url(#c3)"><tspan x="40" fill="#c084fc">role</tspan><tspan x="140.1" fill="#8b949e">:</tspan><tspan x="158.3" fill="#e6edf3">Ethical Hacker &amp; Full-Stack Developer</tspan></text>
+<text x="40" y="196" clip-path="url(#c4)"><tspan x="40" fill="#c084fc">location</tspan><tspan x="140.1" fill="#8b949e">:</tspan><tspan x="158.3" fill="#e6edf3">Tbilisi, Georgia</tspan></text>
+<text x="40" y="224" clip-path="url(#c5)"><tspan x="40" fill="#c084fc">languages</tspan><tspan x="140.1" fill="#8b949e">:</tspan><tspan x="158.3" fill="#e6edf3">Georgian, English</tspan></text>
+<text x="40" y="252" clip-path="url(#c6)"><tspan x="40" fill="#c084fc">next</tspan><tspan x="140.1" fill="#8b949e">:</tspan><tspan x="158.3" fill="#e6edf3">Law School</tspan></text>
+<text x="40" y="280" clip-path="url(#c7)"><tspan x="40" fill="#c084fc">motto</tspan><tspan x="140.1" fill="#8b949e">:</tspan><tspan x="158.3" fill="#e6edf3">"Secure systems, don&#8217;t break them."</tspan></text>
+<text x="40" y="308" clip-path="url(#c8)"><tspan fill="#27c93f">$ </tspan></text>
+
+<rect class="cur" x="58.2" y="293" width="9" height="19" fill="#00d4ff"/>
+</g>
+<rect x="0.5" y="0.5" width="799" height="349" rx="12" fill="none" stroke="#30363d"/>
+</svg>
